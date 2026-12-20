@@ -32,6 +32,8 @@ I share insights about technology, entrepreneurship, storytelling and personal g
 
 [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/asfand.taimoor/) [![Threads](https://img.shields.io/badge/Threads-111827?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@taimoorsalyhal) [![About.me](https://img.shields.io/badge/About.me-00A98F?style=for-the-badge)](https://about.me/taimoorsalyhal) [![Gravatar](https://img.shields.io/badge/Gravatar-1E8CBE?style=for-the-badge&logo=gravatar&logoColor=white)](https://gravatar.com/asfandtaimoor786) [![Crunchbase](https://img.shields.io/badge/Crunchbase-146AFF?style=for-the-badge&logo=crunchbase&logoColor=white)](https://www.crunchbase.com/person/taimoor-salyhal)
 
+[![Fiverr](https://img.shields.io/badge/Fiverr-1B9E62?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/taimoor_1) [![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/taimoorsalyhal)
+
 ## Let's build something
 
 For business inquiries, collaborations or software development projects:
